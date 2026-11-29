@@ -1,0 +1,29 @@
+[
+    {
+        "text": "Company Policy - Page 1\nPolicy section 1: Employees must follow company rules.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "PDF Content",
+            "creation_date": "2026-11-29T10:30:46.308090+00:00"
+        }
+    },
+    {
+        "text": "Company Policy - Page 2\nPolicy section 2: Employees must follow company rules.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 2,
+            "section_heading": "PDF Content",
+            "creation_date": "2026-11-29T10:30:46.308728+00:00"
+        }
+    },
+    {
+        "text": "Company Policy - Page 3\nPolicy section 3: Employees must follow company rules.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 3,
+            "section_heading": "PDF Content",
+            "creation_date": "2026-11-29T10:30:46.309168+00:00"
+        }
+    }
+]
